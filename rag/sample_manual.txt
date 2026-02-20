@@ -1,0 +1,254 @@
+VEHICLE OWNER'S MANUAL
+Model: Apex X5 2024
+Version: 1.0
+
+================================================================================
+CHAPTER 1 — GETTING STARTED
+================================================================================
+
+1.1 Key Fob and Entry
+The Apex X5 uses a proximity-based smart key. As you approach within 1 metre of
+any door handle, the vehicle unlocks automatically if the key fob is in your
+pocket or bag. To lock the vehicle, press the lock button on the door handle or
+walk away — the car locks itself after 30 seconds.
+
+Emergency key blade: A physical blade is hidden inside the fob. Press the small
+release button on the back of the fob to extract it. Use it to open the driver's
+door via the keyhole concealed behind the door-handle trim.
+
+1.2 Starting the Engine
+Sit in the driver's seat with the key fob inside the cabin.
+1. Press the brake pedal firmly.
+2. Press the ENGINE START/STOP button once.
+The instrument cluster will illuminate and the engine will start.
+To stop the engine, press ENGINE START/STOP again while the vehicle is stationary
+with the gear selector in Park (P).
+
+1.3 Gear Selector
+The Apex X5 uses an electronic gear selector on the centre console.
+  P – Park           (engine can only be started in P)
+  R – Reverse
+  N – Neutral
+  D – Drive
+  S – Sport mode     (sharpens throttle response and holds lower gears)
+
+Always come to a complete stop before shifting between D and R.
+
+================================================================================
+CHAPTER 2 — DASHBOARD AND INSTRUMENTATION
+================================================================================
+
+2.1 Instrument Cluster
+The 12.3-inch digital cluster displays:
+  • Speedometer (km/h or mph — configurable in Settings > Units)
+  • Tachometer (engine RPM)
+  • Fuel gauge and range estimate
+  • Engine temperature
+  • Active warnings and notifications
+
+2.2 Warning Lights
+A solid red indicator requires IMMEDIATE attention — pull over safely.
+A solid amber indicator signals a non-urgent fault — schedule service soon.
+A flashing amber indicator indicates an active safety system intervention.
+
+Common warning lights:
+  🔴 Oil Pressure   — Stop engine immediately; check oil level.
+  🔴 Engine Temp    — Stop engine; allow to cool. Check coolant level.
+  🟡 Check Engine   — Have the vehicle scanned for fault codes.
+  🟡 Battery        — Charging system fault; see a technician.
+  🟡 TPMS           — One or more tyre pressures are low (see section 5.2).
+  🟡 Service Due    — Scheduled maintenance is approaching.
+
+2.3 Heads-Up Display (HUD)
+The HUD projects speed, navigation arrows, and speed-limit signs onto the
+windscreen. Adjust brightness in Settings > Display > HUD Brightness (1–10).
+The HUD can be disabled in the same menu.
+
+================================================================================
+CHAPTER 3 — DRIVING FEATURES
+================================================================================
+
+3.1 Adaptive Cruise Control (ACC)
+ACC maintains a set speed and automatically adjusts following distance to the
+vehicle ahead.
+
+To activate:
+1. Accelerate to your desired speed.
+2. Press the cruise control button on the steering wheel (icon: speedometer wave).
+3. Use +/– buttons to adjust speed in 5 km/h increments.
+
+Following distance settings: 1 (closest) to 4 (furthest). Press the car-gap
+button on the steering wheel to cycle through distances.
+
+ACC disengages when:
+  • You press the brake pedal.
+  • You press the cruise button again.
+  • Vehicle speed drops below 25 km/h (traffic stop mode required for lower).
+
+3.2 Lane Keep Assist (LKA)
+LKA detects lane markings and applies gentle steering corrections to keep the
+vehicle centred. A green steering wheel icon in the cluster indicates LKA is
+active. LKA disengages if it detects your hands off the wheel for more than 15
+seconds and sounds an audible alert.
+
+Toggle LKA: Settings > Driver Assistance > Lane Keep Assist.
+
+3.3 Blind Spot Monitoring (BSM)
+BSM uses rear radar sensors to detect vehicles in adjacent lanes. An amber
+indicator illuminates in the relevant door mirror. If you signal to change lanes
+while a vehicle is detected, the warning flashes and an audible chime sounds.
+
+3.4 Emergency Automatic Braking (EAB)
+EAB monitors the road ahead with a forward-facing camera and radar. If a
+collision is imminent and the driver has not braked, EAB applies maximum braking
+force automatically. EAB cannot be disabled by the driver.
+
+================================================================================
+CHAPTER 4 — FUEL AND REFUELLING
+================================================================================
+
+4.1 Fuel Type
+The Apex X5 2024 requires PREMIUM UNLEADED (95 RON minimum; 98 RON recommended).
+Using regular 91 RON fuel may cause knocking and will reduce performance.
+Do NOT use diesel or E85 ethanol blends.
+
+4.2 Fuel Tank Capacity
+Total tank capacity: 65 litres
+Reserve (low-fuel warning triggers): approximately 8 litres remaining
+
+4.3 Refuelling Procedure
+1. Ensure the vehicle is parked and the engine is off.
+2. Press the fuel-door release button (located in the driver's door pocket).
+3. Open the fuel door and unscrew the cap counter-clockwise.
+4. Insert the fuel nozzle fully before dispensing.
+5. When the pump auto-stops, do not top up further (risk of spillage).
+6. Tighten the cap clockwise until you hear two clicks.
+7. Close and press the fuel door until it latches.
+
+Estimated fuel economy:
+  City:         10.5 L/100 km
+  Highway:       7.2 L/100 km
+  Combined:      8.6 L/100 km
+
+================================================================================
+CHAPTER 5 — TYRES AND WHEELS
+================================================================================
+
+5.1 Tyre Specifications
+Standard fitment:
+  Front: 235/45 R18 94W
+  Rear:  235/45 R18 94W
+  Spare: Temporary spare (T135/80 D16) — max speed 80 km/h, max distance 100 km
+
+5.2 Tyre Pressure
+Correct inflation improves safety, fuel economy, and tyre life.
+
+Recommended cold pressures:
+  Standard load (1–3 occupants): Front 230 kPa (33 PSI) / Rear 230 kPa (33 PSI)
+  Full load (4–5 occupants):     Front 250 kPa (36 PSI) / Rear 260 kPa (38 PSI)
+
+Check pressures when tyres are cold (driven less than 3 km). Add 4–6 kPa if
+checking hot tyres and adjust when cold next opportunity.
+
+The TPMS warning light illuminates when any tyre is 25 kPa or more below the
+recommended pressure. After inflating, drive above 25 km/h for 10 minutes for
+the system to reset.
+
+5.3 Tyre Rotation
+Rotate tyres every 10,000 km to promote even wear. The recommended pattern for
+the X5 is a straight swap: front-left to rear-left, front-right to rear-right.
+
+5.4 Changing a Flat Tyre
+Required tools (stored in boot under the load floor):
+  • Scissor jack
+  • Wheel brace (T-bar)
+  • Tow hook (also use as jack insertion guide)
+
+Procedure:
+1. Park on firm, level ground; engage hazard lights.
+2. Engage the park brake; place wheel chocks if available.
+3. Loosen wheel bolts ¼ turn (anti-clockwise) before jacking.
+4. Insert the jack under the reinforced jacking point (marked with a triangle).
+5. Raise the vehicle until the flat tyre is 5 cm clear of the ground.
+6. Remove bolts, replace tyre, refit bolts finger-tight.
+7. Lower vehicle; torque bolts to 110 Nm in a star pattern.
+8. Check temporary spare pressure (see section 5.2).
+
+================================================================================
+CHAPTER 6 — MAINTENANCE SCHEDULE
+================================================================================
+
+6.1 Recommended Service Intervals
+
+  Every 10,000 km or 12 months (whichever first):
+    – Engine oil and filter change
+    – Tyre rotation
+    – Visual inspection (brake pads, lights, hoses)
+    – Top up all fluids
+
+  Every 30,000 km or 3 years:
+    – Air filter replacement
+    – Spark plugs replacement
+    – Brake fluid flush
+    – Cabin (pollen) filter replacement
+
+  Every 60,000 km or 5 years:
+    – Timing belt / chain inspection
+    – Coolant flush and refill
+    – Transmission fluid change
+
+6.2 Engine Oil
+Specification: SAE 5W-30 full synthetic (API SN or ILSAC GF-5 certified)
+Capacity:      5.2 litres (with filter)
+Dipstick:      Yellow loop handle on the driver's side of the engine bay.
+
+Oil level check:
+1. Park on level ground; wait 5 minutes after switching off.
+2. Pull dipstick out, wipe clean with a lint-free cloth, reinsert fully.
+3. Pull out again and read level between MIN and MAX marks.
+4. Add oil in 250 mL increments if below MIN.
+
+Do not overfill — excess oil can damage engine seals.
+
+6.3 Coolant
+Specification: Apex OEM Blue coolant (pre-mixed 50/50) — do NOT add water.
+Reservoir:     Translucent tank near the radiator, marked COOLANT MIN/MAX.
+Top up only when engine is cold.
+
+6.4 Windscreen Washer Fluid
+Fill with a quality screen wash rated to at least –10 °C (winter) or –5 °C
+(summer). Do NOT use plain water — it freezes and may grow bacteria.
+
+================================================================================
+CHAPTER 7 — EMERGENCY INFORMATION
+================================================================================
+
+7.1 Jump Starting
+The Apex X5 can be jump-started using standard booster cables.
+Battery location: Under a plastic cover in the driver's side of the boot.
+
+Procedure:
+1. Connect RED (+) cable to dead battery positive (+) terminal.
+2. Connect other RED (+) end to donor vehicle positive (+) terminal.
+3. Connect BLACK (–) cable to donor vehicle negative (–) terminal.
+4. Connect other BLACK (–) end to an unpainted metal earth point in the
+   engine bay (NOT the dead battery negative) — reduces spark risk.
+5. Start donor vehicle; wait 3 minutes.
+6. Start Apex X5.
+7. Remove cables in REVERSE order.
+
+7.2 Towing
+Maximum towing capacity: 1,800 kg (braked trailer)
+               Unbraked: 750 kg
+Ball mount:    50 mm standard tow ball required.
+Tow bar hitch: Available as a factory or dealer-fitted option (Part No. APX-TH18).
+
+7.3 Emergency SOS
+In the event of an accident, the Apex Connect system automatically contacts
+emergency services if an airbag deploys. You can also manually trigger SOS by
+pressing and holding the SOS button (red telephone icon) on the overhead console
+for 3 seconds. The system will announce your GPS coordinates to the operator.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,7 @@
+# Never commit secrets or local environments
+.env
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+env.example
